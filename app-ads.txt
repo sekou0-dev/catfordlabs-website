@@ -1,0 +1,5 @@
+# Catford Labs apps
+# Play7
+google.com, pub-5983839628523166, DIRECT, f08c47fec0942fa0
+# Little Ghost Tiles
+google.com, pub-6600013077522322, DIRECT, f08c47fec0942fa0
