@@ -16,7 +16,7 @@ Then visit [http://localhost:8080](http://localhost:8080).
 
 ## GitHub Pages
 
-In GitHub: **Settings → Pages → Deploy from a branch → `main` / `/ (root)`**. Custom domain is `www.catfordlabs.com` (see `CNAME`). Turn on **Enforce HTTPS** once the certificate is listed as ready.
+In GitHub: **Settings → Pages → Deploy from a branch → `main` / `/ (root)`**. Custom domain is `catfordlabs.com` (GitHub redirects `www` to it) (see `CNAME`). Turn on **Enforce HTTPS** once the certificate is listed as ready.
 
 Apex `catfordlabs.com` must use these GitHub Pages A records only:
 
